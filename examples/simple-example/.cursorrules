@@ -1,0 +1,16 @@
+# AI Router — cursor-memory-system example
+# Simple single-project setup
+
+## Routing Table
+| Task is about...    | Load this file    |
+|---------------------|-------------------|
+| My Blog / WordPress | blog/STATE.md     |
+| All Projects        | MASTER_INDEX.md   |
+
+## Server Access
+- Main server: ssh user@192.168.1.10  (replace with your IP)
+
+## Golden Rules
+1. Never load more than 1 STATE.md at a time
+2. STATE.md files contain all credentials — never ask the user to repeat them
+3. When in doubt: read MASTER_INDEX.md

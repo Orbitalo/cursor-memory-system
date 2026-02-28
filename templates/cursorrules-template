@@ -1,0 +1,24 @@
+# AI Router — Context Memory System
+# RULE: Read only this file on startup. Then load ONLY the one relevant STATE.md.
+# Never load more than 1 STATE.md at a time into context.
+
+## Routing Table
+| Task is about...              | Load this file                  |
+|-------------------------------|---------------------------------|
+| Project A / Frontend          | project-a/STATE.md              |
+| Project B / Backend API       | project-b/STATE.md              |
+| Project C / Database          | project-c/STATE.md              |
+| Infrastructure / Servers      | infrastructure/STATE.md         |
+| All Projects / Overview       | MASTER_INDEX.md                 |
+
+## Server Access (always available)
+# Add your server connection details here
+# Example:
+# - Main server: ssh user@YOUR_SERVER_IP
+# - Dev server:  ssh user@YOUR_DEV_IP
+
+## Golden Rules
+1. Protect context window — never load more than needed
+2. STATE.md files are auto-generated — always current
+3. When in doubt: read MASTER_INDEX.md, don't guess
+4. Credentials are in STATE.md — never ask the user to repeat them
